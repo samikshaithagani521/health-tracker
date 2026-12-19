@@ -1,0 +1,3 @@
+# user data created when the app runs
+*.csv
+__pycache__/
